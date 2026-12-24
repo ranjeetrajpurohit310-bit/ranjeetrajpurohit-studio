@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranjeet Rajpurohit — AI UGC Ads &amp; Creative 3D Video Studio</title>
+  <meta name="description" content="Short-form AI UGC performance ads and cinematic VFX edits for DTC beverage, wellness, home, and automotive brands. Crafted by Ranjeet Rajpurohit." />
+  <meta property="og:title" content="Ranjeet Rajpurohit — AI UGC Ads &amp; Creative Video" />
+  <meta property="og:description" content="Ads engineered to feel shot on set. High-converting vertical AI UGC cuts and cinematic VFX edits for modern DTC brands." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23120e0b' stroke='%23dfbe8a' stroke-width='1.4'/%3E%3Cpath d='M9 26V10h7a4 4 0 0 1 0 8H9m4.5 0L19 26m3 0V10h4.5a3.2 3.2 0 0 1 0 6.4H22m3.8 0L29 26' fill='none' stroke='%23edd3a6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <canvas id="sculpture-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark" id="brand-home-link" aria-label="Ranjeet Rajpurohit Home">
+        <span class="brand-monogram" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" style="color:#edd3a6">
+            <path d="M5 18V6h5.5a3 3 0 0 1 0 6H5" />
+            <path d="M8.5 12 13 18" />
+            <path d="M14 18V6h3.5a2.5 2.5 0 0 1 0 5H14" />
+            <path d="M17.2 11 20 18" />
+          </svg>
+        </span>
+        <span>Ranjeet Rajpurohit</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" id="nav-work">Work</a>
+        <a href="#process" id="nav-process">Process</a>
+        <a href="#packages" id="nav-packages">Packages</a>
+        <a href="#contact" id="nav-contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta" id="nav-start-project">
+        <span>Start a Project</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7M7 7h10v10" />
+        </svg>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#work">Selected Work</a>
+    <a href="#process">How I Build</a>
+    <a href="#packages">Starter Packages</a>
+    <a href="#contact" class="mobile-cta">Start a Project</a>
+  </nav>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero showcase">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">AI UGC Ads &middot; VFX Editing &middot; Creative Direction</span>
+          <h1 class="hero-title">Ads engineered to feel <em>shot on set.</em></h1>
+          <p class="hero-subtitle">
+            I craft short-form AI UGC video ads and cinematic VFX edits for DTC brands that want sharper hooks, faster testing, and studio-grade polish without booking another creator shoot.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary" id="hero-explore-cta">
+              <span>Explore the Reel</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary" id="hero-book-cta">Book a Test Batch</a>
+          </div>
+
+          <div class="hero-specs" aria-label="Production standards">
+            <div class="spec-item">
+              <span class="spec-value">9:16 &amp; 16:9</span>
+              <span class="spec-label">Reels, TikTok &amp; YT</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-value">1080p MP4</span>
+              <span class="spec-label">Paid-Social Masters</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-value">4&ndash;5 Days</span>
+              <span class="spec-label">First Cut Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Floating Monolith Stage -->
+        <div class="hero-stage-wrap">
+          <div class="stage-plinth-glow" aria-hidden="true"></div>
+
+          <div class="hero-stage" id="hero-3d-stage" role="region" aria-label="Interactive 3D portfolio turntable">
+            <div class="stage-orbit" id="stage-orbit">
+              <div class="stage-pedestal" aria-hidden="true"></div>
+
+              <div class="stage-card is-active" data-index="0" data-slot="0" data-project="fabula" role="button" tabindex="0" aria-label="Preview Fabula Organic Coffee ad">
+                <div class="stage-card-body">
+                  <img src="assets/fabula-coffee.jpg" alt="Rich organic espresso pouring into a clear double-walled glass mug on basalt stone" />
+                  <div class="stage-card-shade"></div>
+                  <div class="stage-card-glare"></div>
+                  <div class="stage-card-top">
+                    <span>01 / Beverage</span>
+                    <span>00:30</span>
+                  </div>
+                  <div class="stage-card-meta">
+                    <div>
+                      <div class="stage-card-kicker">AI UGC Spec Ad</div>
+                      <div class="stage-card-title">Fabula Coffee</div>
+                    </div>
+                    <span class="stage-play-chip" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-card" data-index="1" data-slot="1" data-project="sink" role="button" tabindex="0" aria-label="Preview Sink Organizer UGC ad">
+                <div class="stage-card-body">
+                  <img src="assets/sink-organizer.jpg" alt="Matte black and brushed brass kitchen sink organizer beside dark granite basin" />
+                  <div class="stage-card-shade"></div>
+                  <div class="stage-card-glare"></div>
+                  <div class="stage-card-top">
+                    <span>02 / Home</span>
+                    <span>9:16</span>
+                  </div>
+                  <div class="stage-card-meta">
+                    <div>
+                      <div class="stage-card-kicker">DTC Gadget Ad</div>
+                      <div class="stage-card-title">Sink Organizer</div>
+                    </div>
+                    <span class="stage-play-chip" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-card" data-index="2" data-slot="2" data-project="bmw" role="button" tabindex="0" aria-label="Preview BMW M4 GTS AI VFX Edit">
+                <div class="stage-card-body">
+                  <img src="assets/bmw-m4-vfx.jpg" alt="Matte dark charcoal track coupe with carbon GT wing inside a golden-lit concrete tunnel" />
+                  <div class="stage-card-shade"></div>
+                  <div class="stage-card-glare"></div>
+                  <div class="stage-card-top">
+                    <span>03 / Auto VFX</span>
+                    <span>16:9</span>
+                  </div>
+                  <div class="stage-card-meta">
+                    <div>
+                      <div class="stage-card-kicker">Cinematic Edit</div>
+                      <div class="stage-card-title">BMW M4 GTS</div>
+                    </div>
+                    <span class="stage-play-chip" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-card" data-index="3" data-slot="3" data-project="concept" role="button" tabindex="0" aria-label="Preview Concept Edit and Spec Script">
+                <div class="stage-card-body">
+                  <img src="assets/concept-edit.jpg" alt="Smoked glass optical prism refracting a warm champagne gold beam inside a dark studio" />
+                  <div class="stage-card-shade"></div>
+                  <div class="stage-card-glare"></div>
+                  <div class="stage-card-top">
+                    <span>04 / Concept</span>
+                    <span>Spec</span>
+                  </div>
+                  <div class="stage-card-meta">
+                    <div>
+                      <div class="stage-card-kicker">Hook &amp; Storyboard</div>
+                      <div class="stage-card-title">Concept Reel</div>
+                    </div>
+                    <span class="stage-play-chip" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-controls" role="tablist" aria-label="Switch featured 3D reel card">
+            <button class="stage-tab is-active" id="stage-tab-0" data-stage="0" role="tab" aria-selected="true">01 Coffee</button>
+            <button class="stage-tab" id="stage-tab-1" data-stage="1" role="tab" aria-selected="false">02 Home</button>
+            <button class="stage-tab" id="stage-tab-2" data-stage="2" role="tab" aria-selected="false">03 Auto</button>
+            <button class="stage-tab" id="stage-tab-3" data-stage="3" role="tab" aria-selected="false">04 Concept</button>
+          </div>
+          <span class="stage-hint">Move cursor or drag to orbit &middot; Click front frame to play</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="section-divider"></div></div>
+
+    <!-- Selected Work Exhibition -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title" id="work-heading">Built to <em>hold attention.</em></h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter portfolio items">
+            <button class="filter-btn is-active" id="filter-all" data-filter="all">All Work</button>
+            <button class="filter-btn" id="filter-ugc" data-filter="ugc">AI UGC Ads</button>
+            <button class="filter-btn" id="filter-vfx" data-filter="vfx">VFX &amp; Auto</button>
+            <button class="filter-btn" id="filter-concept" data-filter="concept">Concept &amp; Script</button>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <!-- Featured Wide Card: BMW M4 GTS -->
+          <article class="work-card is-wide reveal" data-category="vfx" id="work-card-bmw">
+            <div class="work-tilt" data-project="bmw" role="button" tabindex="0" aria-label="Open BMW M4 GTS AI Edit VFX details">
+              <div class="work-surface">
+                <div class="work-glare" aria-hidden="true"></div>
+                <div class="work-media">
+                  <img src="assets/bmw-m4-vfx.jpg" alt="BMW M4 GTS inspired matte dark track coupe in misty concrete tunnel with golden lighting" />
+                  <div class="work-media-overlay"></div>
+                  <div class="work-media-top">
+                    <span class="work-tag">AI Edit &amp; VFX</span>
+                    <span class="work-duration">16:9 Cinema</span>
+                  </div>
+                  <span class="work-play-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </div>
+                <div class="work-body">
+                  <span class="work-client">Automotive Spec Reel</span>
+                  <h3 class="work-title">BMW M4 GTS &mdash; AI VFX Edit</h3>
+                  <p class="work-desc">High-contrast speed ramping, volumetric light styling, atmospheric composites, and sound-synced frame transitions crafted for maximum visual punch.</p>
+                  <div class="work-footer">
+                    <span>41.1 MB &middot; Color &amp; VFX</span>
+                    <span class="work-open-label">Inspect Breakdown &rarr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vertical Card: Fabula Coffee -->
+          <article class="work-card is-half reveal" data-category="ugc" id="work-card-fabula">
+            <div class="work-tilt" data-project="fabula" role="button" tabindex="0" aria-label="Watch Fabula Organic Coffee spec ad">
+              <div class="work-surface">
+                <div class="work-glare" aria-hidden="true"></div>
+                <div class="work-media">
+                  <img src="assets/fabula-coffee.jpg" alt="Organic espresso pouring into clear double-walled glass mug" />
+                  <div class="work-media-overlay"></div>
+                  <div class="work-media-top">
+                    <span class="work-tag">Wellness &amp; Beverage</span>
+                    <span class="work-duration">00:30</span>
+                  </div>
+                  <span class="work-play-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </div>
+                <div class="work-body">
+                  <span class="work-client">DTC Spec Ad</span>
+                  <h3 class="work-title">Fabula Organic Coffee</h3>
+                  <p class="work-desc">Problem to agitation, product swap, trust proof badges, lifestyle sip reaction, and clean splash end card.</p>
+                  <div class="work-footer">
+                    <span>9:16 Vertical &middot; Public Reel</span>
+                    <span class="work-open-label">Play Sample &rarr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vertical Card: Sink Organizer -->
+          <article class="work-card is-half reveal" data-category="ugc" id="work-card-sink">
+            <div class="work-tilt" data-project="sink" role="button" tabindex="0" aria-label="Watch Sink Organizer UGC ad">
+              <div class="work-surface">
+                <div class="work-glare" aria-hidden="true"></div>
+                <div class="work-media">
+                  <img src="assets/sink-organizer.jpg" alt="Modern matte black and brushed brass kitchen sink organizer caddy" />
+                  <div class="work-media-overlay"></div>
+                  <div class="work-media-top">
+                    <span class="work-tag">Home &amp; Kitchen</span>
+                    <span class="work-duration">9:16 Ad</span>
+                  </div>
+                  <span class="work-play-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </div>
+                <div class="work-body">
+                  <span class="work-client">Problem-Solution UGC</span>
+                  <h3 class="work-title">Kitchen Sink Organizer</h3>
+                  <p class="work-desc">Tactile before-and-after utility framing built for Shopify and Amazon paid social conversions.</p>
+                  <div class="work-footer">
+                    <span>9:16 Vertical &middot; Public Reel</span>
+                    <span class="work-open-label">Play Sample &rarr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wide Card: Concept Edit & Idea Soup Spec Script -->
+          <article class="work-card is-wide reveal" data-category="concept" id="work-card-concept">
+            <div class="work-tilt" data-project="concept" role="button" tabindex="0" aria-label="Watch Concept Edit and Spec Hook Rewrite">
+              <div class="work-surface">
+                <div class="work-glare" aria-hidden="true"></div>
+                <div class="work-media">
+                  <img src="assets/concept-edit.jpg" alt="Sculptural optical glass prism refracting champagne light beam" style="object-position: center 46%;" />
+                  <div class="work-media-overlay"></div>
+                  <div class="work-media-top">
+                    <span class="work-tag">Retention &amp; Script</span>
+                    <span class="work-duration">Spec Edit</span>
+                  </div>
+                  <span class="work-play-btn" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </div>
+                <div class="work-body">
+                  <span class="work-client">Concept Edit &amp; Hook Rewrite</span>
+                  <h3 class="work-title">Visual Pacing &amp; Spec Storytelling</h3>
+                  <p class="work-desc">Paired with the Idea Soup hook rewrite: curiosity-gap openers, intentional J-cut risers, tactile glitch interrupts, and retention-driven pacing.</p>
+                  <div class="work-footer">
+                    <span>Edit + Script Package &middot; Public Reel</span>
+                    <span class="work-open-label">Watch &amp; Read &rarr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="section-divider"></div></div>
+
+    <!-- Interactive Exploded 3D Ad Anatomy -->
+    <section class="section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">How I Build</span>
+            <h2 class="section-title" id="process-heading">Four layers of a <em>converting cut.</em></h2>
+          </div>
+          <p class="section-lead">
+            Every short-form ad is structured like a miniature commercial. Select a beat below to pull the 3D frame stack apart and inspect what sits inside.
+          </p>
+        </div>
+
+        <div class="anatomy-grid">
+          <div class="anatomy-steps reveal" role="tablist" aria-label="Ad production layers">
+            <button class="anatomy-step is-active" id="anatomy-step-0" data-layer="0" role="tab" aria-selected="true">
+              <span class="step-num">01</span>
+              <div>
+                <h3 class="step-title">Pattern-Interrupt Hook</h3>
+                <p class="step-desc">A sharp spoken opener paired with immediate visual motion so the right buyer stops scrolling without feeling yelled at.</p>
+              </div>
+              <span class="step-time">00&ndash;03s</span>
+            </button>
+
+            <button class="anatomy-step" id="anatomy-step-1" data-layer="1" role="tab" aria-selected="false">
+              <span class="step-num">02</span>
+              <div>
+                <h3 class="step-title">Hero Product &amp; Swap</h3>
+                <p class="step-desc">Clean studio framing with natural physics, real hand grips, lighting continuity, and a grounded lifestyle scene.</p>
+              </div>
+              <span class="step-time">03&ndash;12s</span>
+            </button>
+
+            <button class="anatomy-step" id="anatomy-step-2" data-layer="2" role="tab" aria-selected="false">
+              <span class="step-num">03</span>
+              <div>
+                <h3 class="step-title">Trust &amp; Proof Layer</h3>
+                <p class="step-desc">Fast, readable benefit callouts and certification badges synced to voiceover beats so claims register effortlessly.</p>
+              </div>
+              <span class="step-time">12&ndash;22s</span>
+            </button>
+
+            <button class="anatomy-step" id="anatomy-step-3" data-layer="3" role="tab" aria-selected="false">
+              <span class="step-num">04</span>
+              <div>
+                <h3 class="step-title">Payoff &amp; End Card</h3>
+                <p class="step-desc">Satisfying reaction frame dissolving into a crisp brand end card built for clean Meta, TikTok, and Shorts conversion.</p>
+              </div>
+              <span class="step-time">22&ndash;30s</span>
+            </button>
+          </div>
+
+          <div class="anatomy-stage reveal" aria-hidden="true">
+            <div class="anatomy-stack" id="anatomy-stack" data-focus="0">
+              <div class="anatomy-layer layer-scene" data-layer="1">
+                <img src="assets/fabula-coffee.jpg" alt="" />
+              </div>
+
+              <div class="anatomy-layer layer-hook is-highlighted" data-layer="0">
+                <span class="mock-label">Hook Overlay &middot; 00:01</span>
+                <p class="mock-hook-line">&ldquo;Your morning coffee shouldn&rsquo;t feel like a gamble on your stomach.&rdquo;</p>
+              </div>
+
+              <div class="anatomy-layer layer-proof" data-layer="2">
+                <span class="mock-label">Proof Badge Layer</span>
+                <div class="proof-chip-row">
+                  <div class="proof-chip">USDA ORGANIC</div>
+                  <div class="proof-chip">MOLD-FREE</div>
+                  <div class="proof-chip">LOW-ACID pH</div>
+                  <div class="proof-chip">LAB TESTED</div>
+                </div>
+              </div>
+
+              <div class="anatomy-layer layer-endcard" data-layer="3">
+                <span class="mock-end-sub">Clean 1080p MP4 Master</span>
+                <div class="mock-cta-bar">Taste the Difference</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="section-divider"></div></div>
+
+    <!-- Transparent Starter Packages -->
+    <section class="section" id="packages" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Starter Packages</span>
+            <h2 class="section-title" id="packages-heading">Simple scope. <em>No agency bloat.</em></h2>
+          </div>
+          <p class="section-lead">
+            Start with one clean test video before committing to a monthly testing rhythm. Every package delivers sharp 1080p MP4 files ready to upload.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card reveal" id="package-single">
+            <div class="package-top">
+              <h3 class="package-name">Single Test Ad</h3>
+            </div>
+            <div class="package-price-wrap">
+              <span class="package-price-prefix">Starting at</span>
+              <div class="package-price">$150 <span>/ project</span></div>
+            </div>
+            <p class="package-summary">Ideal for founders testing AI UGC creative against an existing winning ad set.</p>
+            <ul class="package-list">
+              <li>1 &times; 15&ndash;30s AI UGC video ad (9:16)</li>
+              <li>2 opening hook variations to split-test</li>
+              <li>Script polish, voiceover &amp; subtitles</li>
+              <li>1 revision round included</li>
+              <li>Delivered in 4&ndash;5 business days</li>
+            </ul>
+            <button class="btn-secondary package-cta" id="select-package-single" data-package="Single Test Ad ($150)">Choose Test Ad</button>
+          </article>
+
+          <article class="package-card is-featured reveal" id="package-batch">
+            <div class="package-top">
+              <h3 class="package-name">DTC Launch Batch</h3>
+              <span class="package-flag">Best Value</span>
+            </div>
+            <div class="package-price-wrap">
+              <span class="package-price-prefix">Starting at</span>
+              <div class="package-price">$390 <span>/ batch</span></div>
+            </div>
+            <p class="package-summary">Built for paid social teams ready to test fresh angles across Meta Reels, TikTok, and Shorts.</p>
+            <ul class="package-list">
+              <li>3 &times; unique ad concepts (15&ndash;30s each)</li>
+              <li>6 total opening hook cuts for rapid testing</li>
+              <li>Proof-badge overlays &amp; custom end cards</li>
+              <li>Music-synced SFX &amp; 1080p clean masters</li>
+              <li>2 revision rounds + raw aspect exports</li>
+            </ul>
+            <button class="btn-primary package-cta" id="select-package-batch" data-package="DTC Launch Batch ($390)">Choose Launch Batch</button>
+          </article>
+
+          <article class="package-card reveal" id="package-partner">
+            <div class="package-top">
+              <h3 class="package-name">Creative Retainer</h3>
+            </div>
+            <div class="package-price-wrap">
+              <span class="package-price-prefix">Tailored scope</span>
+              <div class="package-price">Custom <span>/ month</span></div>
+            </div>
+            <p class="package-summary">Ongoing fresh hooks, automotive/product VFX edits, and iterative ad refreshes every week.</p>
+            <ul class="package-list">
+              <li>8+ fresh video ad cuts every month</li>
+              <li>Performance-led hook rewrites &amp; iterations</li>
+              <li>Hero product or VFX showcase edits (16:9 / 9:16)</li>
+              <li>Priority turnaround &amp; direct workflow</li>
+              <li>Flexible scope for launches &amp; seasonal promos</li>
+            </ul>
+            <button class="btn-secondary package-cta" id="select-package-partner" data-package="Creative Retainer (Custom)">Discuss Retainer</button>
+          </article>
+        </div>
+
+        <p class="packages-note reveal">
+          Need a quick custom sample concept note before booking? Send your product link below and I&rsquo;ll reply with two hook ideas you can use right away.
+        </p>
+      </div>
+    </section>
+
+    <div class="container"><div class="section-divider"></div></div>
+
+    <!-- Contact & Brief Studio -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Start a Project</span>
+          <h2 class="contact-heading" id="contact-heading">Let&rsquo;s build your next <em>winning cut.</em></h2>
+          <p class="contact-copy">
+            Drop your product link and the angle you want to test. No automated funnel or account manager &mdash; you speak directly with me.
+          </p>
+
+          <div class="contact-details">
+            <div>
+              <span class="contact-detail-label">Direct Email</span>
+              <div class="email-row">
+                <a href="mailto:ranjeetrajpurohit310@gmail.com" class="contact-email-link" id="direct-email-link">ranjeetrajpurohit310@gmail.com</a>
+                <button type="button" class="copy-pill" id="copy-email-btn">Copy</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="contact-detail-label">Focus Categories</span>
+              <p class="contact-meta-text">Functional beverages, wellness, supplements, home gadgets &amp; automotive VFX edits</p>
+            </div>
+
+            <div>
+              <span class="contact-detail-label">Location &amp; Response</span>
+              <p class="contact-meta-text">India &middot; Working with DTC brands worldwide &middot; Replies within 24 hours</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="brief-form-card reveal">
+          <form id="project-brief-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="brief-name">Your Name</label>
+                <input type="text" id="brief-name" name="name" placeholder="Alex Rivera" required />
+              </div>
+
+              <div class="field">
+                <label for="brief-email">Work Email</label>
+                <input type="email" id="brief-email" name="email" placeholder="you@yourbrand.com" required />
+              </div>
+
+              <div class="field">
+                <label for="brief-brand">Brand or Product URL</label>
+                <input type="text" id="brief-brand" name="brand" placeholder="yourbrand.com" />
+              </div>
+
+              <div class="field">
+                <label for="brief-niche">Category</label>
+                <select id="brief-niche" name="niche">
+                  <option value="Beverage & Wellness">Beverage &amp; Wellness</option>
+                  <option value="Supplements & Nutrition">Supplements &amp; Nutrition</option>
+                  <option value="Home, Kitchen & Gadgets">Home, Kitchen &amp; Gadgets</option>
+                  <option value="Automotive / VFX Edit">Automotive / VFX Edit</option>
+                  <option value="Concept Script & Editing">Concept Script &amp; Editing</option>
+                  <option value="Other DTC Brand">Other DTC Brand</option>
+                </select>
+              </div>
+
+              <div class="field is-full">
+                <label for="brief-package">Package Interest</label>
+                <select id="brief-package" name="package">
+                  <option value="Single Test Ad ($150)">Single Test Ad ($150)</option>
+                  <option value="DTC Launch Batch ($390)" selected>DTC Launch Batch ($390) &mdash; Best Value</option>
+                  <option value="Creative Retainer (Custom)">Creative Retainer (Custom)</option>
+                  <option value="Not sure yet &mdash; send hook ideas">Not sure yet &mdash; send hook ideas</option>
+                </select>
+              </div>
+
+              <div class="field is-full">
+                <label for="brief-notes">What should this ad accomplish?</label>
+                <textarea id="brief-notes" name="notes" placeholder="Share your hero product, main objection you want to solve, or any reference ad you like."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" id="brief-submit-btn">
+                <span>Send Project Brief</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z" />
+                  <path d="M22 2 11 13" />
+                </svg>
+              </button>
+              <button type="button" class="btn-secondary" id="copy-brief-btn">Copy Brief Text</button>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-wordmark">Ranjeet <em>Rajpurohit</em></div>
+        <div class="footer-links">
+          <a href="#work">Selected Work</a>
+          <a href="#process">Process</a>
+          <a href="#packages">Packages</a>
+          <a href="#contact">Contact</a>
+          <a href="#top">Back to top &uarr;</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ranjeet Rajpurohit. All rights reserved.</span>
+        <span>AI UGC Performance Ads &middot; VFX &amp; Creative Editing</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Cinema Reel Modal -->
+  <div class="modal-backdrop" id="reel-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close preview modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-player" id="modal-player"></div>
+
+      <div class="modal-info">
+        <span class="modal-kicker" id="modal-kicker">AI UGC Ad</span>
+        <h3 class="modal-title" id="modal-title">Fabula Organic Coffee</h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-beats" id="modal-beats"></div>
+
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modal-drive-link">Open Video on Google Drive</a>
+          <button type="button" class="btn-secondary" id="modal-request-similar">Request a Similar Cut</button>
+          <p class="modal-note" id="modal-note"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
