@@ -14,11 +14,11 @@
       title: 'Fabula Organic Coffee',
       desc: 'A 30-second vertical spec ad showing how I structure problem-to-swap coffee ads: clear opener, glass-mug pour, clean proof badges, and a simple end card.',
       image: 'assets/work-coffee.jpg',
-      driveId: '1tcDVEH_RgxXWHNnCKiK9VmFxbHxg7ZFA',
-      driveUrl: 'https://drive.google.com/file/d/1tcDVEH_RgxXWHNnCKiK9VmFxbHxg7ZFA/view?usp=drivesdk',
+      driveId: '1rccPAp-1zuV3NM-yvxayTfgpSoq3rh0J',
+      driveUrl: 'https://drive.google.com/file/d/1rccPAp-1zuV3NM-yvxayTfgpSoq3rh0J/view?usp=drivesdk',
       isPublic: true,
       category: 'Beverage & Wellness',
-      note: 'Google Drive sometimes takes 2–3 seconds to buffer into HD. Client deliveries are sharp 1080p MP4.',
+      note: 'Google Drive sometimes takes 2–5 seconds to buffer into HD. Client deliveries are clean 1080p MP4 masters.',
       beats: [
         ['01 Hook', 'Simple stomach-discomfort coffee opener in the first 3 seconds.'],
         ['02 Swap', 'Clean pour into a clear double-walled glass mug with natural grip.'],
@@ -44,7 +44,7 @@
       ]
     },
     bmw: {
-      kicker: 'Concept Edit · Automotive VFX · 16:9',
+      kicker: 'Personal Study · Automotive VFX · 16:9',
       title: 'BMW M4 GTS — AI VFX',
       desc: 'A personal concept edit exploring dark tunnel lighting, atmospheric fog, speed-ramped transitions, and bass-synced pacing.',
       image: 'assets/work-bmw.jpg',
@@ -52,7 +52,7 @@
       driveUrl: 'https://drive.google.com/file/d/1WSTRZxL6lpLn_8btNNorAthEq1Yp0Uyr/view?usp=drivesdk',
       isPublic: false,
       category: 'Automotive / VFX Edit',
-      note: 'Currently set to private in Drive. Email me directly if you want to view the raw link.',
+      note: 'Private file on Drive. Email me directly if you would like to view it.',
       beats: [
         ['01 Mood', 'Dark concrete tunnel setting with warm amber & crimson highlights.'],
         ['02 Rhythm', 'Speed-ramped camera pushes synced tightly to audio cues.'],
@@ -61,20 +61,20 @@
       ]
     },
     concept: {
-      kicker: 'Spec Study · Edit & Script Rewrite',
+      kicker: 'Spec Study · Edit & Hook Structure',
       title: 'Pacing & Hook Rewrite',
-      desc: 'A concept edit paired with a written hook rewrite (Idea Soup spec script) testing curiosity-gap openings, J-cut risers, and clean pattern breaks.',
+      desc: 'A personal pacing study exploring curiosity-gap openings, J-cut risers, and clean pattern breaks for short-form video retention.',
       image: 'assets/work-concept.jpg',
       driveId: '1yemZSofb-NoK_RTmDwL5DNEu4f_xCf6y',
       driveUrl: 'https://drive.google.com/file/d/1yemZSofb-NoK_RTmDwL5DNEu4f_xCf6y/view?usp=drivesdk',
       isPublic: true,
       category: 'Script & Concept Edit',
-      note: 'Public concept reel. Ask via email if you would like to read the accompanying script rewrite.',
+      note: 'Public concept reel. Email me if you want the breakdown notes.',
       beats: [
-        ['01 Angles', 'Three title ideas drafted before locking the edit opening.'],
+        ['01 Angles', 'Multiple hook angles tested on paper before locking the opening.'],
         ['02 Hook', '0:00–0:13 tight spoken opener with crisp visual interrupt.'],
         ['03 Bridge', '0:13–0:25 black-frame J-cut and riser to hold curiosity.'],
-        ['04 Drop', 'Music mute cue transitioning smoothly into the main point.']
+        ['04 Drop', 'Clean audio mute cue leading straight into the main payoff.']
       ]
     }
   };
@@ -140,22 +140,19 @@
     reveals.forEach(el => el.classList.add('is-visible'));
   }
 
-  /* Hero Interactive 3D Depth Parallax (Floating Lens + Background Poster Word) */
+  /* Subtle Interactive Lens Parallax Inside PORTFOLIO Wordmark */
   const heroPoster = document.getElementById('hero-poster');
-  const heroCenter = document.getElementById('hero-center-3d');
-  const heroBgWord = document.getElementById('hero-bg-word');
+  const heroLensO = document.getElementById('hero-o-lens');
 
-  if (heroPoster && heroCenter && heroBgWord && !REDUCED_MOTION) {
+  if (heroPoster && heroLensO && !REDUCED_MOTION) {
     heroPoster.addEventListener('pointermove', (e) => {
       const rect = heroPoster.getBoundingClientRect();
       const nx = (e.clientX - rect.left) / rect.width - 0.5;
       const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      heroCenter.style.transform = `rotateY(${(nx * 14).toFixed(2)}deg) rotateX(${(-ny * 10).toFixed(2)}deg) translate3d(${(nx * 12).toFixed(1)}px, ${(ny * 8).toFixed(1)}px, 0)`;
-      heroBgWord.style.transform = `translate(calc(-50% + ${(-nx * 24).toFixed(1)}px), calc(-56% + ${(-ny * 12).toFixed(1)}px)) translateZ(-40px)`;
+      heroLensO.style.transform = `translate(${(nx * 6).toFixed(1)}px, ${(ny * 4).toFixed(1)}px) rotate(${(nx * 8).toFixed(1)}deg)`;
     });
     heroPoster.addEventListener('pointerleave', () => {
-      heroCenter.style.transform = 'rotateY(0deg) rotateX(0deg)';
-      heroBgWord.style.transform = 'translate(-50%, -56%) translateZ(-40px)';
+      heroLensO.style.transform = 'translate(0, 0) rotate(0deg)';
     });
   }
 
